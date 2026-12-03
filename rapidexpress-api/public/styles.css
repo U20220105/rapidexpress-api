@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f4f6f5; color: #1c2b24; }
+header { background: #1b4d3e; color: #fff; padding: 18px 24px; }
+header h1 { margin: 0; font-size: 24px; }
+header p { margin: 4px 0 0; font-size: 13px; opacity: .85; }
+nav { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #d9e0dc; }
+nav button { border: 1px solid #1b4d3e; background: #fff; color: #1b4d3e; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+nav button.activo { background: #1b4d3e; color: #fff; }
+main { padding: 20px 24px; max-width: 1200px; margin: 0 auto; }
+h2 { color: #1b4d3e; margin-top: 0; }
+h3 { color: #1b4d3e; margin: 0 0 10px; font-size: 16px; }
+.tarjeta { background: #fff; border: 1px solid #d9e0dc; border-radius: 8px; padding: 16px; margin-bottom: 18px; }
+form .campos { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+label { display: flex; flex-direction: column; font-size: 12px; font-weight: bold; gap: 4px; }
+input, select { padding: 8px; border: 1px solid #b8c4be; border-radius: 5px; font-size: 14px; }
+.acciones { margin-top: 12px; display: flex; gap: 8px; }
+button.primario { background: #1b4d3e; color: #fff; border: 0; padding: 9px 16px; border-radius: 6px; cursor: pointer; }
+button.secundario { background: #e8eeea; color: #1b4d3e; border: 0; padding: 9px 16px; border-radius: 6px; cursor: pointer; }
+button.peligro { background: #b3261e; color: #fff; border: 0; padding: 5px 9px; border-radius: 5px; cursor: pointer; font-size: 12px; }
+button.editar { background: #2b6cb0; color: #fff; border: 0; padding: 5px 9px; border-radius: 5px; cursor: pointer; font-size: 12px; }
+.tabla-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; background: #fff; }
+th { background: #1b4d3e; color: #fff; text-align: left; padding: 8px; white-space: nowrap; }
+td { padding: 7px 8px; border-bottom: 1px solid #e3e9e5; }
+tr:nth-child(even) td { background: #f6f9f7; }
+.vacio { color: #6b7a72; font-style: italic; padding: 8px 0; }
+#mensaje { position: fixed; bottom: 18px; right: 18px; background: #1b4d3e; color: #fff; padding: 10px 16px; border-radius: 6px; display: none; max-width: 320px; }
+#mensaje.error { background: #b3261e; }
+footer { text-align: center; font-size: 12px; color: #6b7a72; padding: 20px; }
