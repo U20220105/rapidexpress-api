@@ -1,0 +1,9 @@
+﻿services:
+  rapidexpress:
+    build: .
+    container_name: u20220105
+    ports:
+      - "9033:3000"
+    env_file:
+      - .env
+    restart: unless-stopped
